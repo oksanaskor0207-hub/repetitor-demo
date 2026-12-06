@@ -93,6 +93,8 @@
     transition: opacity .5s var(--v-ease-out), transform .5s var(--v-ease-out); transition-delay: calc(var(--i, 0) * 90ms + 220ms); }
   .tag::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: .28em; height: 1px; background: var(--nb-line); }
   .tags.v-cue-on .tag { opacity: 1; transform: rotate(var(--r, 0deg)); }
+  /* низкий горизонтальный экран (телефон на боку): стикеры ложатся на текст - прячем */
+  @media (orientation: landscape) and (max-height: 500px) { .tags { display: none; } }
   .hero__cta { margin-top: var(--v-6); display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); }
   .hero__hint { font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 30ch; }
   .hero__hint b { color: var(--v-ink); font-weight: 600; }
