@@ -217,6 +217,8 @@ body:has(> .v-page) { margin: 0; }
 /* Без анимаций: меньше и мягче, но не ноль */
 @media (prefers-reduced-motion: reduce) {
   .v-page [data-v-cue], .v-page .v-ki { opacity: 1 !important; transform: none !important; }
+  /* вторая реплика hero без анимаций накладывается на первую - прячем */
+  .v-page .hero__turn { display: none; }
   .v-page [data-v-reveal] { clip-path: none !important; }
   .v-page .v-layer { transform: none !important; }
   .v-page [data-v-in] > * { opacity: 1; transform: none; transition: none; }
